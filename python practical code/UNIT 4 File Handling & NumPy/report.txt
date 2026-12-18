@@ -1,0 +1,3 @@
+SERVER LOG REPORT
+Total Lines: 20
+Total Words: 100

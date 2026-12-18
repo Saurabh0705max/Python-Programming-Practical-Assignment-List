@@ -1,0 +1,50 @@
+[
+    {
+        "ID": 1,
+        "Name": "Rahul",
+        "Branch": "CSE",
+        "Score": 85
+    },
+    {
+        "ID": 2,
+        "Name": "Aman",
+        "Branch": "AIML",
+        "Score": 90
+    },
+    {
+        "ID": 3,
+        "Name": "Neha",
+        "Branch": "CSE",
+        "Score": 78
+    },
+    {
+        "ID": 5,
+        "Name": "Ravi",
+        "Branch": "AIML",
+        "Score": 88
+    },
+    {
+        "ID": 6,
+        "Name": "Priya",
+        "Branch": "CSE",
+        "Score": 92
+    },
+    {
+        "ID": 7,
+        "Name": "Amit",
+        "Branch": "ECE",
+        "Score": 70
+    },
+    {
+        "ID": 8,
+        "Name": "Karan",
+        "Branch": "AIML",
+        "Score": 80
+    },
+    {
+        "ID": 9,
+        "Name": "Anu",
+        "Branch": "CSE",
+        "Score": 75
+    }
+]
